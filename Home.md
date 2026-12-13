@@ -13,4 +13,3 @@
 - **[Troubleshooting](Troubleshooting)** — Ollama down, token storage, daemon logs, routines that won't run.
 
 Engineering docs (blueprint, research notes, Jetson recipe) live in the repo's `docs/` folder, versioned with the code.
-Welcome to the mcprs wiki!
